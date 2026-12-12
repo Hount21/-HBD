@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #111827;
+    font-family: "IBM Plex Sans Thai", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #111827;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Outfit", "IBM Plex Sans Thai", sans-serif;
+}
+
+.font-sans-thai {
+  font-family: "IBM Plex Sans Thai", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@keyframes tulip-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-tulip-bob {
+  animation: tulip-bob 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tulip-bob {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
